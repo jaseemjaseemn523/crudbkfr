@@ -1,0 +1,28 @@
+.container {
+  width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.container {
+  width: 400px;
+  margin: auto;
+  text-align: center;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 90%;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+h1{
+  margin-bottom: 10px;
+  line-height: 60px;
+}
